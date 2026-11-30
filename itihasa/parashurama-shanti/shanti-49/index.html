@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 49 — Kṛṣṇa Retells Rāma&#x27;s Life — and the Sea Gives Land — Paraśurāma</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Paraśurāma</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ परशुरामाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Paraśurāma</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Paraśurāma in the Śānti Parva</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 49 — Kṛṣṇa Retells Rāma&#x27;s Life — and the Sea Gives Land</a><span>&rsaquo;</span><span class="here">Adhyāya 49 — Kṛṣṇa Retells Rāma&#x27;s Life — and the Sea Gives Land</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 49 — Kṛṣṇa Retells Rāma&#x27;s Life — and the Sea Gives Land</span><span class="bl-mr lang-mr">एकोनपञ्चाशोऽध्यायः — कृष्णांनी सांगितलेले रामचरित्र — आणि समुद्राने दिलेली जमीन</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकोनपञ्चाशोऽध्यायः</div>
+<p class="meta"><span class="bl-en lang-en">Kṛṣṇa Retells Rāma&#x27;s Life — and the Sea Gives Land</span><span class="bl-mr lang-mr">कृष्णांनी सांगितलेले रामचरित्र — आणि समुद्राने दिलेली जमीन</span> &middot; <span class="bl-en lang-en">80 verses</span><span class="bl-mr lang-mr">80 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Kṛṣṇa answers Yudhiṣṭhira&#x27;s question with the whole life of Rāma Jāmadagnya: the charus of Ṛcīka and Satyavatī and their exchange, the birth of Jamadagni and of Viśvāmitra, Reṇukā, Kārtavīrya&#x27;s insult and his slaying, the twenty-one cleansings and Samantapañcaka, the gift of the earth to Kaśyapa — and the answer itself: the kṣatriyas spared regrew and became kings again (vv. 52–53), the surviving lines were hidden and protected by brāhmaṇas (vv. 66–79), and those reborn in royal lines were slain again at Kurukṣetra (v. 2). The sea-reclamation: the ocean, in terror of Jāmadagnya, makes the land of Śūrpāraka for him (v. 59). Kaśyapa receives the earth and enters the forest (v. 60); Rāma retires to Mahendra. Vaiśampāyana closes: Kṛṣṇa, having spoken, drove on in his chariot like the sun (v. 80).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कृष्ण युधिष्ठिरांच्या प्रश्नाचे उत्तर राम जामदग्न्यांच्या संपूर्ण चरित्राने देतात : ऋचीक आणि सत्यवतीचे चरू आणि त्यांची अदलाबदल, जमदग्नींचा आणि विश्वामित्राचा जन्म, रेणुका, कार्तवीर्याचा अपमान आणि त्याचा वध, एकवीस वेळा शुद्धीकरण आणि समंतपंचक, कश्यपांना पृथ्वीदान — आणि उत्तर हेच : वाचवलेले क्षत्रिय पुन्हा वाढले आणि राजे झाले (श्लोक 52-53), वाचलेल्या वंशांना ब्राह्मणांनी लपवून रक्षण केले (श्लोक 66-79), आणि राजवंशांत पुन्हा जन्मलेले कुरुक्षेत्रावर पुन्हा मारले गेले (श्लोक 2). समुद्राने जमीन दिली : जामदग्न्यांच्या भीतीने समुद्राने त्यांच्यासाठी शूर्पारक देश निर्माण केला (श्लोक 59). कश्यप पृथ्वी स्वीकारून वनात जातात (श्लोक 60); राम महेंद्रावर निवृत्त होतात. वैशंपायन कथेचा समारोप करतात : कृष्ण बोलून सूर्याप्रमाणे रथाने पुढे निघून गेले (श्लोक 80).</p></div>
+<div class="recnote"><b>Textual note.</b> Text: the BORI Critical Edition (as in the GRETIL electronic text), Śānti Parva Adhyāyas 48–49 (15 + 80 verses). No vulgate verses are interpolated into the CE text. Variant readings between the editions are flagged in on-page textual notes where they affect the sense.</div>
+<ul class="themes"><li><span class="bl-en lang-en">Kṛṣṇa narrates Rāma&#x27;s life to answer Yudhiṣṭhira&#x27;s question</span><span class="bl-mr lang-mr">कृष्ण युधिष्ठिरांच्या प्रश्नाचे उत्तर रामचरित्राने देतात</span></li><li><span class="bl-en lang-en">the charus and their exchange; Jamadagni&#x27;s and Viśvāmitra&#x27;s births</span><span class="bl-mr lang-mr">चरू आणि त्यांची अदलाबदल; जमदग्नींचा आणि विश्वामित्राचा जन्म</span></li><li><span class="bl-en lang-en">Kārtavīrya&#x27;s insult, his slaying, the twenty-one cleansings</span><span class="bl-mr lang-mr">कार्तवीर्याचा अपमान, त्याचा वध, एकवीस वेळा शुद्धीकरण</span></li><li><span class="bl-en lang-en">the answer: spared kṣatriyas regrew; hidden lines protected by brāhmaṇas</span><span class="bl-mr lang-mr">उत्तर : वाचलेले क्षत्रिय पुन्हा वाढले; लपवलेल्या वंशांचे ब्राह्मणांनी रक्षण केले</span></li><li><span class="bl-en lang-en">the sea-reclamation: the ocean makes Śūrpāraka for Jāmadagnya (v. 59)</span><span class="bl-mr lang-mr">समुद्राने जमीन दिली : जामदग्न्यांसाठी शूर्पारक निर्माण (श्लोक 59)</span></li><li><span class="bl-en lang-en">the gift of the earth to Kaśyapa; retirement to Mahendra</span><span class="bl-mr lang-mr">कश्यपांना पृथ्वीदान; महेंद्रावरील निवृत्ती</span></li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="80"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="80" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span><span class="deva verse-first">शृणु कौन्तेय रामस्य मया यावत्परिश्रुतम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span><span class="deva verse-first">यथा च जामदग्न्येन कोटिशः क्षत्रिया हताः ।</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span><span class="deva verse-first">जह्नोरजह्नुस्तनयो बल्लवस्तस्य चात्मजः ।</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span><span class="deva verse-first">उग्रं तपः समातिष्ठत्सहस्राक्षसमो भुवि ।</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+  <span><span class="deva verse-first">तमुग्रतपसं दृष्ट्वा सहस्राक्षः पुरंदरः ।</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></span>
+  <span><span class="deva verse-first">पुत्रत्वमगमद्राजंस्तस्य लोकेश्वरेश्वरः ।</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></span>
+  <span><span class="deva verse-first">तस्य कन्याभवद्राजन्नाम्ना सत्यवती प्रभो ।</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 8</span><span class="bl-mr lang-mr">श्लोक 8</span></span>
+  <span><span class="deva verse-first">ततः प्रीतस्तु कौन्तेय भार्गवः कुरुनन्दन ।</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 9</span><span class="bl-mr lang-mr">श्लोक 9</span></span>
+  <span><span class="deva verse-first">आहूय चाह तां भार्यामृचीको भार्गवस्तदा ।</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 10</span><span class="bl-mr lang-mr">श्लोक 10</span></span>
+  <span><span class="deva verse-first">तस्या जनिष्यते पुत्रो दीप्तिमान्क्षत्रियर्षभः ।</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 11</span><span class="bl-mr lang-mr">श्लोक 11</span></span>
+  <span><span class="deva verse-first">तवापि पुत्रं कल्याणि धृतिमन्तं तपोन्वितम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 12</span><span class="bl-mr lang-mr">श्लोक 12</span></span>
+  <span><span class="deva verse-first">इत्येवमुक्त्वा तां भार्यामृचीको भृगुनन्दनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 13</span><span class="bl-mr lang-mr">श्लोक 13</span></span>
+  <span><span class="deva verse-first">एतस्मिन्नेव काले तु तीर्थयात्रापरो नृपः ।</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 14</span><span class="bl-mr lang-mr">श्लोक 14</span></span>
+  <span><span class="deva verse-first">चरुद्वयं गृहीत्वा तु राजन्सत्यवती तदा ।</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 15</span><span class="bl-mr lang-mr">श्लोक 15</span></span>
+  <span><span class="deva verse-first">माता तु तस्याः कौन्तेय दुहित्रे स्वं चरुं ददौ ।</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 16</span><span class="bl-mr lang-mr">श्लोक 16</span></span>
+  <span><span class="deva verse-first">अथ सत्यवती गर्भं क्षत्रियान्तकरं तदा ।</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 17</span><span class="bl-mr lang-mr">श्लोक 17</span></span>
+  <span><span class="deva verse-first">तामृचीकस्तदा दृष्ट्वा ध्यानयोगेन वै ततः ।</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 18</span><span class="bl-mr lang-mr">श्लोक 18</span></span>
+  <span><span class="deva verse-first">मात्रासि व्यंसिता भद्रे चरुव्यत्यासहेतुना ।</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 19</span><span class="bl-mr lang-mr">श्लोक 19</span></span>
+  <span><span class="deva verse-first">जनिष्यते हि ते भ्राता ब्रह्मभूतस्तपोधनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 20</span><span class="bl-mr lang-mr">श्लोक 20</span></span>
+  <span><span class="deva verse-first">सैवमुक्ता महाभागा भर्त्रा सत्यवती तदा ।</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 21</span><span class="bl-mr lang-mr">श्लोक 21</span></span>
+  <span><span class="deva verse-first">नार्होऽसि भगवन्नद्य वक्तुमेवंविधं वचः ।</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 22</span><span class="bl-mr lang-mr">श्लोक 22</span></span>
+  <span><span class="deva verse-first">नैष संकल्पितः कामो मया भद्रे तथा त्वयि ।</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 23</span><span class="bl-mr lang-mr">श्लोक 23</span></span>
+  <span><span class="deva verse-first">इच्छंल्लोकानपि मुने सृजेथाः किं पुनर्मम ।</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 24</span><span class="bl-mr lang-mr">श्लोक 24</span></span>
+  <span><span class="deva verse-first">नोक्तपूर्वं मया भद्रे स्वैरेष्वप्यनृतं वचः ।</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 25</span><span class="bl-mr lang-mr">श्लोक 25</span></span>
+  <span><span class="deva verse-first">काममेवं भवेत्पौत्रो ममेह तव चैव ह ।</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 26</span><span class="bl-mr lang-mr">श्लोक 26</span></span>
+  <span><span class="deva verse-first">पुत्रे नास्ति विशेषो मे पौत्रे वा वरवर्णिनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 27</span><span class="bl-mr lang-mr">श्लोक 27</span></span>
+  <span><span class="deva verse-first">ततः सत्यवती पुत्रं जनयामास भार्गवम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 28</span><span class="bl-mr lang-mr">श्लोक 28</span></span>
+  <span><span class="deva verse-first">विश्वामित्रं च दायादं गाधिः कुशिकनन्दनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 29</span><span class="bl-mr lang-mr">श्लोक 29</span></span>
+  <span><span class="deva verse-first">आर्चीको जनयामास जमदग्निः सुदारुणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 30</span><span class="bl-mr lang-mr">श्लोक 30</span></span>
+  <span><span class="deva verse-first">एतस्मिन्नेव काले तु कृतवीर्यात्मजो बली ।</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 31</span><span class="bl-mr lang-mr">श्लोक 31</span></span>
+  <span><span class="deva verse-first">ददाह पृथिवीं सर्वां सप्तद्वीपां सपत्तनाम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 32</span><span class="bl-mr lang-mr">श्लोक 32</span></span>
+  <span><span class="deva verse-first">तृषितेन स कौरव्य भिक्षितश्चित्रभानुना ।</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 33</span><span class="bl-mr lang-mr">श्लोक 33</span></span>
+  <span><span class="deva verse-first">ग्रामान्पुराणि घोषांश्च पत्तनानि च वीर्यवान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 34</span><span class="bl-mr lang-mr">श्लोक 34</span></span>
+  <span><span class="deva verse-first">स तस्य पुरुषेन्द्रस्य प्रभावेन महातपाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 35</span><span class="bl-mr lang-mr">श्लोक 35</span></span>
+  <span><span class="deva verse-first">स शून्यमाश्रमारण्यं वरुणस्यात्मजस्य तत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 36</span><span class="bl-mr lang-mr">श्लोक 36</span></span>
+  <span><span class="deva verse-first">आपवस्तं ततो रोषाच्छशापार्जुनमच्युत ।</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 37</span><span class="bl-mr lang-mr">श्लोक 37</span></span>
+  <span><span class="deva verse-first">त्वया न वर्जितं मोहाद्यस्माद्वनमिदं मम ।</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 38</span><span class="bl-mr lang-mr">श्लोक 38</span></span>
+  <span><span class="deva verse-first">अर्जुनस्तु महाराज बली नित्यं शमात्मकः ।</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 39</span><span class="bl-mr lang-mr">श्लोक 39</span></span>
+  <span><span class="deva verse-first">तस्य पुत्राः सुबलिनः शापेनासन्पितुर्वधे ।</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 40</span><span class="bl-mr lang-mr">श्लोक 40</span></span>
+  <span><span class="deva verse-first">जमदग्निधेन्वास्ते वत्समानिन्युर्भरतर्षभ ।</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 41</span><span class="bl-mr lang-mr">श्लोक 41</span></span>
+  <span><span class="deva verse-first">ततोऽर्जुनस्य बाहूंस्तु छित्त्वा वै पौरुषान्वितः ।</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 42</span><span class="bl-mr lang-mr">श्लोक 42</span></span>
+  <span><span class="deva verse-first">अर्जुनस्य सुतास्ते तु संभूयाबुद्धयस्तदा ।</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 43</span><span class="bl-mr lang-mr">श्लोक 43</span></span>
+  <span><span class="deva verse-first">अपातयन्त भल्लाग्रैः शिरः कायान्नराधिप ।</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 44</span><span class="bl-mr lang-mr">श्लोक 44</span></span>
+  <span><span class="deva verse-first">ततः पितृवधामर्षाद्रामः परममन्युमान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 45</span><span class="bl-mr lang-mr">श्लोक 45</span></span>
+  <span><span class="deva verse-first">ततः स भृगुशार्दूलः कार्तवीर्यस्य वीर्यवान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 46</span><span class="bl-mr lang-mr">श्लोक 46</span></span>
+  <span><span class="deva verse-first">स हैहयसहस्राणि हत्वा परममन्युमान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 47</span><span class="bl-mr lang-mr">श्लोक 47</span></span>
+  <span><span class="deva verse-first">स तथा सुमहातेजाः कृत्वा निःक्षत्रियां महीम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 48</span><span class="bl-mr lang-mr">श्लोक 48</span></span>
+  <span><span class="deva verse-first">ततो वर्षसहस्रेषु समतीतेषु केषु चित् ।</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 49</span><span class="bl-mr lang-mr">श्लोक 49</span></span>
+  <span><span class="deva verse-first">विश्वामित्रस्य पौत्रस्तु रैभ्यपुत्रो महातपाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 50</span><span class="bl-mr lang-mr">श्लोक 50</span></span>
+  <span><span class="deva verse-first">ये ते ययातिपतने यज्ञे सन्तः समागताः ।</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 51</span><span class="bl-mr lang-mr">श्लोक 51</span></span>
+  <span><span class="deva verse-first">मिथ्याप्रतिज्ञो राम त्वं कत्थसे जनसंसदि ।</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 52</span><span class="bl-mr lang-mr">श्लोक 52</span></span>
+  <span><span class="deva verse-first">स पुनः क्षत्रियशतैः पृथिवीमनुसंतताम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 53</span><span class="bl-mr lang-mr">श्लोक 53</span></span>
+  <span><span class="deva verse-first">ततो ये क्षत्रिया राजञ्शतशस्तेन जीविताः ।</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 54</span><span class="bl-mr lang-mr">श्लोक 54</span></span>
+  <span><span class="deva verse-first">स पुनस्ताञ्जघानाशु बालानपि नराधिप ।</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 55</span><span class="bl-mr lang-mr">श्लोक 55</span></span>
+  <span><span class="deva verse-first">जातं जातं स गर्भं तु पुनरेव जघान ह ।</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 56</span><span class="bl-mr lang-mr">श्लोक 56</span></span>
+  <span><span class="deva verse-first">त्रिःसप्तकृत्वः पृथिवीं कृत्वा निःक्षत्रियां प्रभुः ।</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 57</span><span class="bl-mr lang-mr">श्लोक 57</span></span>
+  <span><span class="deva verse-first">क्षत्रियाणां तु शेषार्थं करेणोद्दिश्य कश्यपः ।</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 58</span><span class="bl-mr lang-mr">श्लोक 58</span></span>
+  <span><span class="deva verse-first">गच्छ पारं समुद्रस्य दक्षिणस्य महामुने ।</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 59</span><span class="bl-mr lang-mr">श्लोक 59</span></span>
+  <span><span class="deva verse-first">ततः शूर्पारकं देशं सागरस्तस्य निर्ममे ।</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 60</span><span class="bl-mr lang-mr">श्लोक 60</span></span>
+  <span><span class="deva verse-first">कश्यपस्तु महाराज प्रतिगृह्य महीमिमाम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 61</span><span class="bl-mr lang-mr">श्लोक 61</span></span>
+  <span><span class="deva verse-first">ततः शूद्राश्च वैश्याश्च यथास्वैरप्रचारिणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 62</span><span class="bl-mr lang-mr">श्लोक 62</span></span>
+  <span><span class="deva verse-first">अराजके जीवलोके दुर्बला बलवत्तरैः ।</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 63</span><span class="bl-mr lang-mr">श्लोक 63</span></span>
+  <span><span class="deva verse-first">ततः कालेन पृथिवी प्रविवेश रसातलम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 64</span><span class="bl-mr lang-mr">श्लोक 64</span></span>
+  <span><span class="deva verse-first">ऊरुणा धारयामास कश्यपः पृथिवीं ततः ।</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 65</span><span class="bl-mr lang-mr">श्लोक 65</span></span>
+  <span><span class="deva verse-first">रक्षिणश्च समुद्दिश्य प्रायाचत्पृथिवी तदा ।</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 66</span><span class="bl-mr lang-mr">श्लोक 66</span></span>
+  <span><span class="deva verse-first">सन्ति ब्रह्मन्मया गुप्ता नृषु क्षत्रियपुंगवाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 67</span><span class="bl-mr lang-mr">श्लोक 67</span></span>
+  <span><span class="deva verse-first">अस्ति पौरवदायादो विडूरथसुतः प्रभो ।</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 68</span><span class="bl-mr lang-mr">श्लोक 68</span></span>
+  <span><span class="deva verse-first">तथानुकम्पमानेन यज्वनाथामितौजसा ।</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 69</span><span class="bl-mr lang-mr">श्लोक 69</span></span>
+  <span><span class="deva verse-first">सर्वकर्माणि कुरुते तस्यर्षेः शूद्रवद्धि सः ।</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 70</span><span class="bl-mr lang-mr">श्लोक 70</span></span>
+  <span><span class="deva verse-first">शिबेः पुत्रो महातेजा गोपतिर्नाम नामतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 71</span><span class="bl-mr lang-mr">श्लोक 71</span></span>
+  <span><span class="deva verse-first">प्रतर्दनस्य पुत्रस्तु वत्सो नाम महायशाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 72</span><span class="bl-mr lang-mr">श्लोक 72</span></span>
+  <span><span class="deva verse-first">दधिवाहनपौत्रस्तु पुत्रो दिविरथस्य ह ।</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 73</span><span class="bl-mr lang-mr">श्लोक 73</span></span>
+  <span><span class="deva verse-first">बृहद्रथो महाबाहुर्भुवि भूतिपुरस्कृतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 74</span><span class="bl-mr lang-mr">श्लोक 74</span></span>
+  <span><span class="deva verse-first">मरुत्तस्यान्ववाये तु क्षत्रियास्तुर्वसोस्त्रयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 75</span><span class="bl-mr lang-mr">श्लोक 75</span></span>
+  <span><span class="deva verse-first">एते क्षत्रियदायादास्तत्र तत्र परिश्रुताः ।</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 76</span><span class="bl-mr lang-mr">श्लोक 76</span></span>
+  <span><span class="deva verse-first">एतेषां पितरश्चैव तथैव च पितामहाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 77</span><span class="bl-mr lang-mr">श्लोक 77</span></span>
+  <span><span class="deva verse-first">तेषामपचितिश्चैव मया कार्या न संशयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 78</span><span class="bl-mr lang-mr">श्लोक 78</span></span>
+  <span><span class="deva verse-first">ततः पृथिव्या निर्दिष्टांस्तान्समानीय कश्यपः ।</span></span>
+</a>
+<a class="verse-link" href="verse-79.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 79</span><span class="bl-mr lang-mr">श्लोक 79</span></span>
+  <span><span class="deva verse-first">तेषां पुत्राश्च पौत्राश्च येषां वंशाः प्रतिष्ठिताः ।</span></span>
+</a>
+<a class="verse-link" href="verse-80.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 80</span><span class="bl-mr lang-mr">श्लोक 80</span></span>
+  <span><span class="deva verse-first">एवं ब्रुवन्नेव यदुप्रवीरो; युधिष्ठिरं धर्मभृतां वरिष्ठम् ।</span></span>
+</a>
+<div class="pagenav"><a href="../shanti-48/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 48 — The Question on the Battlefield</div></a><a class="next" href="../../../itihasa/parashurama-mahabharata/vana-115/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 115 — Satyavatī, the Two Charus, and the Birth of Jamadagni</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ परशुरामाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Paraśurāma Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">परशुराम अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'parashurama-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

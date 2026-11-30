@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 23 — Kārtavīrya Arjuna — the Thousand Arms, the Curse, and the Fall — Paraśurāma</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Paraśurāma</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ परशुरामाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Paraśurāma</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Paraśurāma in the Harivaṃśa</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 23 — Kārtavīrya Arjuna — the Thousand Arms, the Curse, and the Fall</a><span>&rsaquo;</span><span class="here">Adhyāya 23 — Kārtavīrya Arjuna — the Thousand Arms, the Curse, and the Fall</span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 23 — Kārtavīrya Arjuna — the Thousand Arms, the Curse, and the Fall</span><span class="bl-mr lang-mr">त्रयोविंशोऽध्यायः — कार्तवीर्य अर्जुन — हजार बाहू, शाप आणि पतन</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">त्रयोविंशोऽध्यायः</div>
+<p class="meta"><span class="bl-en lang-en">Kārtavīrya Arjuna — the Thousand Arms, the Curse, and the Fall</span><span class="bl-mr lang-mr">कार्तवीर्य अर्जुन — हजार बाहू, शाप आणि पतन</span> &middot; <span class="bl-en lang-en">28 verses</span><span class="bl-mr lang-mr">28 श्लोक</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Vaiśampāyana narrates to Janamejaya the Kārtavīrya Arjuna episode: Kārtavīrya worships Dattatreya — an incarnation of Viṣṇu — and receives four boons: a thousand arms, victory over adharma, conquest of the earth by dharma, and death only at the hands of a superior in battle (vv. 139–143). He conquers the whole earth with its seven dvīpas and performs seven hundred sacrifices with golden posts and altars, attended by gods, gandharvas and apsarases, while Nārada sings his glory (vv. 144–150). He gives the seven dvīpas as alms to Agni, and Āpava — whose forest was not spared — curses him: another will take his hard-won deed, and a tapasvī brāhmaṇa will cut off his thousand arms and slay him; the curse is fulfilled when he dies at Rāma&#x27;s hands (vv. 151–155). His five remaining sons, the Haihaya and Yādava lines, and the phala-śruti close the episode (vv. 156–166).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वैशंपायन जनमेजयाला कार्तवीर्य अर्जुनाची कथा सांगतात : कार्तवीर्य दत्तात्रेयांची — विष्णूंच्या अवताराची — पूजा करतो आणि चार वर मिळवतो : हजार बाहू, अधर्मावर विजय, धर्माने पृथ्वी जिंकणे आणि केवळ श्रेष्ठ योद्ध्याच्या हातून मृत्यू (श्लोक 139-143). तो सात द्वीपांसह संपूर्ण पृथ्वी जिंकतो आणि सोनेरी यूप व वेदींसह सातशे यज्ञ करतो; देव, गंधर्व व अप्सरा त्याच्या यज्ञात उपस्थित असतात आणि नारद त्याचा महिमा गातात (श्लोक 144-150). तो सात द्वीप अग्नीला दान देतो आणि आपव — ज्यांचे वन वाचवले गेले नाही — त्याला शाप देतात : दुसरा त्याचे कष्टाने मिळवलेले कर्म हिरावून घेईल आणि एक तपस्वी ब्राह्मण त्याचे हजार बाहू छेदून त्याचा वध करील; रामाच्या हातून त्याचा मृत्यू होतो तेव्हा शाप पूर्ण होतो (श्लोक 151-155). त्याचे पाच उरलेले पुत्र, हैहय व यादव वंश आणि फलश्रुती कथेचा समारोप करतात (श्लोक 156-166).</p></div>
+<div class="recnote"><b>Textual note.</b> Text: the BORI Critical Edition (Vaidya 1969, as in the GRETIL electronic text), Harivaṃśa-parva Adhyāya 23, verses 139–166 (28 constituted verses). The vulgate (Gita Press / Bombay) edition numbers this material as its Adhyāya 33; the Critical Edition chapter 33 is a different, 32-verse dānava battle. No vulgate verses are interpolated into the CE text. Ten star passages of the Critical Edition apparatus (*395, *396, *396A, *396B, *397, *398, *399, *400, *401, *402 — 80 half-verses, about 40 verses) are EXCLUDED from this library under the constituted-text policy: they include the Rāvaṇa capture, the burning of Āpava&#x27;s forest, the Janamejaya–Āditya dialogue explaining the burning, the phalaśruti and the closing benediction. The constituted text still reads coherently (vv. 151–155 give curse → death by Rāma), but the motive for the burning is left unanswered there. A star passage prints in reading order before the constituted verse whose number it carries, so it follows the preceding verse (Zürich transliteration cross-check, version 30.6.2007, ch. 23 by Christophe Vielle). One genuine variant is recorded: *396B:2 reads akālaprāvṛḍuddhataṃ in GRETIL against kālaprāvṛdduddhataṃ in Zürich (GRETIL kept). Variant readings between the editions are flagged in on-page textual notes where they affect the sense.</div>
+<ul class="themes"><li><span class="bl-en lang-en">Dattatreya&#x27;s four boons to Kārtavīrya (vv. 139–143)</span><span class="bl-mr lang-mr">दत्तात्रेयांकडून कार्तवीर्याला चार वर (श्लोक 139-143)</span></li><li><span class="bl-en lang-en">the conquest of the seven dvīpas; seven hundred sacrifices</span><span class="bl-mr lang-mr">सात द्वीप जिंकणे; सातशे यज्ञ</span></li><li><span class="bl-en lang-en">Nārada&#x27;s gāthā at the sacrifice</span><span class="bl-mr lang-mr">यज्ञात नारदांची गाथा</span></li><li><span class="bl-en lang-en">the gift to Agni; Āpava&#x27;s curse</span><span class="bl-mr lang-mr">अग्नीला दान; आपवांचा शाप</span></li><li><span class="bl-en lang-en">Bhārgava cuts the thousand arms; the curse fulfilled; death at Rāma&#x27;s hands</span><span class="bl-mr lang-mr">भार्गवांकडून हजार बाहू छेदणे; शाप पूर्ण होणे; रामाच्या हातून मृत्यू</span></li><li><span class="bl-en lang-en">the five remaining sons; the Haihaya and Yādava lines; the phala-śruti</span><span class="bl-mr lang-mr">पाच उरलेले पुत्र; हैहय व यादव वंश; फलश्रुती</span></li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="166"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="166" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-139.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 139</span><span class="bl-mr lang-mr">श्लोक 139</span></span>
+  <span><span class="deva verse-first">स हि वर्षशतं तप्त्वा तपः परमदुश्चरम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-140.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 140</span><span class="bl-mr lang-mr">श्लोक 140</span></span>
+  <span><span class="deva verse-first">तस्मै दत्तो वरान्प्रादाच्चतुरो भूरितेजसः ।</span></span>
+</a>
+<a class="verse-link" href="verse-141.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 141</span><span class="bl-mr lang-mr">श्लोक 141</span></span>
+  <span><span class="deva verse-first">अधर्मे धीयमानस्य सद्भिः स्यान्मे निबर्हणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-142.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 142</span><span class="bl-mr lang-mr">श्लोक 142</span></span>
+  <span><span class="deva verse-first">संग्रामान्सुबहूञ्जित्वा हत्वा चारीन्सहस्रशः ।</span></span>
+</a>
+<a class="verse-link" href="verse-143.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 143</span><span class="bl-mr lang-mr">श्लोक 143</span></span>
+  <span><span class="deva verse-first">तस्य बाहुसहस्रं तु युध्यतः किल भारत ।</span></span>
+</a>
+<a class="verse-link" href="verse-144.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 144</span><span class="bl-mr lang-mr">श्लोक 144</span></span>
+  <span><span class="deva verse-first">तेनेयं पृथिवी कृत्स्ना सप्तद्वीपा सपत्तना ।</span></span>
+</a>
+<a class="verse-link" href="verse-145.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 145</span><span class="bl-mr lang-mr">श्लोक 145</span></span>
+  <span><span class="deva verse-first">तेन सप्तसु द्वीपेषु सप्त यज्ञशतानि वै ।</span></span>
+</a>
+<a class="verse-link" href="verse-146.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 146</span><span class="bl-mr lang-mr">श्लोक 146</span></span>
+  <span><span class="deva verse-first">सर्वे यज्ञा महाबाहो तस्यासन्भूरिदक्षिणाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-147.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 147</span><span class="bl-mr lang-mr">श्लोक 147</span></span>
+  <span><span class="deva verse-first">सर्वे देवैर्महाराज विमानस्थैरलंकृताः ।</span></span>
+</a>
+<a class="verse-link" href="verse-148.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 148</span><span class="bl-mr lang-mr">श्लोक 148</span></span>
+  <span><span class="deva verse-first">यस्य यज्ञे जगौ गाथां गन्धर्वो नारदस्तथा ।</span></span>
+</a>
+<a class="verse-link" href="verse-149.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 149</span><span class="bl-mr lang-mr">श्लोक 149</span></span>
+  <span><span class="deva verse-first">न नूनं कार्तवीर्यस्य गतिं यास्यन्ति पार्थिवाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-150.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 150</span><span class="bl-mr lang-mr">श्लोक 150</span></span>
+  <span><span class="deva verse-first">स हि सप्तसु द्वीपेषु खड्गी चर्मी शरासनी ।</span></span>
+</a>
+<a class="verse-link" href="verse-151.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 151</span><span class="bl-mr lang-mr">श्लोक 151</span></span>
+  <span><span class="deva verse-first">स भिक्षामददाद्वीरः सप्त द्वीपान्विभावसोः ।</span></span>
+</a>
+<a class="verse-link" href="verse-152.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 152</span><span class="bl-mr lang-mr">श्लोक 152</span></span>
+  <span><span class="deva verse-first">यस्मान्न वर्जितमिदं वनं ते मम हेहय ।</span></span>
+</a>
+<a class="verse-link" href="verse-153.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 153</span><span class="bl-mr lang-mr">श्लोक 153</span></span>
+  <span><span class="deva verse-first">छित्त्वा बाहुसहस्रं ते प्रमथ्य तरसा बली ।</span></span>
+</a>
+<a class="verse-link" href="verse-154.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 154</span><span class="bl-mr lang-mr">श्लोक 154</span></span>
+  <span><span class="deva verse-first">अनष्टद्रव्यता यस्य बभूवामित्रकर्शन ।</span></span>
+</a>
+<a class="verse-link" href="verse-155.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 155</span><span class="bl-mr lang-mr">श्लोक 155</span></span>
+  <span><span class="deva verse-first">रामात्ततोऽस्य मृत्युर्वै तस्य शापान्महामुनेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-156.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 156</span><span class="bl-mr lang-mr">श्लोक 156</span></span>
+  <span><span class="deva verse-first">तस्य पुत्रशतस्यासन्पञ्च शेषा महात्मनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-157.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 157</span><span class="bl-mr lang-mr">श्लोक 157</span></span>
+  <span><span class="deva verse-first">शूरसेनश्च शूरश्च धृष्टोक्तः कृष्ण एव च ।</span></span>
+</a>
+<a class="verse-link" href="verse-158.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 158</span><span class="bl-mr lang-mr">श्लोक 158</span></span>
+  <span><span class="deva verse-first">जयध्वजस्य पुत्रस्तु तालजङ्घो महाबलः ।</span></span>
+</a>
+<a class="verse-link" href="verse-159.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 159</span><span class="bl-mr lang-mr">श्लोक 159</span></span>
+  <span><span class="deva verse-first">तेषां कुले महाराज हेहयानां महात्मनाम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-160.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 160</span><span class="bl-mr lang-mr">श्लोक 160</span></span>
+  <span><span class="deva verse-first">तौण्डिकेरा इति ख्यातास्तालजङ्घास्तथैव च ।</span></span>
+</a>
+<a class="verse-link" href="verse-161.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 161</span><span class="bl-mr lang-mr">श्लोक 161</span></span>
+  <span><span class="deva verse-first">वृषप्रभृतयो राजन्यादवाः पुण्यकर्मिणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-162.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 162</span><span class="bl-mr lang-mr">श्लोक 162</span></span>
+  <span><span class="deva verse-first">वृषणाद्वृष्णयः सर्वे मधोस्तु माधवाः स्मृताः ।</span></span>
+</a>
+<a class="verse-link" href="verse-163.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 163</span><span class="bl-mr lang-mr">श्लोक 163</span></span>
+  <span><span class="deva verse-first">न तस्य वित्तनाशः स्यान्नष्टं प्रतिलभेच्च सः ।</span></span>
+</a>
+<a class="verse-link" href="verse-164.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 164</span><span class="bl-mr lang-mr">श्लोक 164</span></span>
+  <span><span class="deva verse-first">एते ययातिपुत्राणां पञ्च वंशा विशां पते ।</span></span>
+</a>
+<a class="verse-link" href="verse-165.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 165</span><span class="bl-mr lang-mr">श्लोक 165</span></span>
+  <span><span class="deva verse-first">श्रुत्वा पञ्चविसर्गं तु राजा धर्मार्थकोविदः ।</span></span>
+</a>
+<a class="verse-link" href="verse-166.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 166</span><span class="bl-mr lang-mr">श्लोक 166</span></span>
+  <span><span class="deva verse-first">लभेत्पञ्च वरांश्चैष दुर्लभानिह लौकिकान् ।</span></span>
+</a>
+<div class="pagenav"><a href="../../../itihasa/parashurama-ramayana/balakanda-76/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous work</span><span class="bl-mr lang-mr">← मागील ग्रंथ</span></div><div>Sarga 76 — The Return to Ayodhyā and the Princes&#x27; Married Life</div></a><a class="next" href="../../../itihasa/parashurama-shanti/shanti-48/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 48 — The Question on the Battlefield</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ परशुरामाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Paraśurāma Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">परशुराम अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'parashurama-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
